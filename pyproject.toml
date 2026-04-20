@@ -1,0 +1,5 @@
+[project]
+name = "app"
+version = "0.1.0"
+dependencies = [ "fastapi==0.109.2", "pydantic==2.6.1", "pydantic-core==2.16.2", "openai", "python-dotenv", "numpy", "httpx", "email-validator" ]
+requires-python = "~=3.12.0"
